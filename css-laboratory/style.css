@@ -71,3 +71,23 @@ a:hover {
     color: darkblue;
     text-decoration: underline;
 }
+
+/*lab4 CSS*/
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+.card {
+    width: 280px;
+    padding: 30px;
+    margin: 20px;
+    border: 1px solid #b8c6d4;
+    border-radius: 8px;
+    background-color: #f8fbff;
+}
