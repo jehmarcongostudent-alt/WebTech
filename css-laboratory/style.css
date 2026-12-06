@@ -35,3 +35,39 @@ h2, h3 {
 p {
     font-size: 16px;
 }
+
+/*lab3 CSS*/
+body {
+    background-color: white;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    font-size: 32px;
+    color: darkblue;
+    text-align: center;
+}
+
+h2 {
+    font-size: 22px;
+    color: darkgreen;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+ul {
+    line-height: 1.8;
+}
+
+a {
+    color: darkgreen;
+    text-decoration: none;
+}
+
+a:hover {
+    color: darkblue;
+    text-decoration: underline;
+}
