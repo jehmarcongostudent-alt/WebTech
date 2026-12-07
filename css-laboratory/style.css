@@ -91,3 +91,22 @@ body {
     border-radius: 8px;
     background-color: #f8fbff;
 }
+
+/*Lab5*/
+.card-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1 1 220px;
+    max-width: 300px;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    gap: 20px;
+}

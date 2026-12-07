@@ -1,0 +1,2519 @@
+commit 757373917fbfbd922799c56eb3ef02e54aa560f9
+Author:     jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
+AuthorDate: 2026-12-06 17:58:26 +0000
+Commit:     jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
+CommitDate: 2026-12-06 17:58:26 +0000
+
+    lab4
+
+diff --git a/css-laboratory/lab4.html b/css-laboratory/lab4.html
+new file mode 100644
+index 0000000..e8b094e
+--- /dev/null
++++ b/css-laboratory/lab4.html
+@@ -0,0 +1,29 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++    <link rel="stylesheet" href="style.css">
++</head>
++<body>
++    <div class="card">
++        <h2>card1</h2>
++        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos aliquid unde magni, ad facilis consequuntur doloremque soluta incidunt necessitatibus accusamus hic quae nulla sequi! Nobis, numquam quasi. Odio, totam cupiditate?</p>
++    </div>
++    <div class="card">
++        <h2>card2</h2>
++        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Earum itaque nobis esse veniam tempora corporis impedit a. Laudantium rerum non cum eius voluptate, omnis earum iure maiores nulla atque debitis.</p>
++    </div>
++    <div class="card">
++        <h2>card3</h2>
++        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Explicabo qui similique voluptate veniam? Possimus unde, est magnam maiores ut quam et velit distinctio impedit voluptatibus rerum, labore neque nemo deserunt!</p>
++    </div>
++
++    <!-- Reflection-->
++     <h2>Reflection</h2>
++     <p>Padding is the space inside the cards border which is between the border and the content or paragraph. Margin is the space outside the border</p>
++     <p>It makes sure that padding and border are inside the cards set width and height meaning adding extra padding won't make the box wider than it should</p>
++     <p>Too much would look bad and would waste space, it can push other cards outside its alignment.</p>
++</body>
++</html>
+\ No newline at end of file
+diff --git a/css-laboratory/style.css b/css-laboratory/style.css
+index febc6d5..9f45577 100644
+--- a/css-laboratory/style.css
++++ b/css-laboratory/style.css
+@@ -70,4 +70,24 @@ a {
+ a:hover {
+     color: darkblue;
+     text-decoration: underline;
+-}
+\ No newline at end of file
++}
++
++/*lab4 CSS*/
++* {
++    box-sizing: border-box;
++}
++
++body {
++    font-family: Arial, sans-serif;
++    background-color: #f4f4f4;
++    padding: 20px;
++}
++
++.card {
++    width: 280px;
++    padding: 30px;
++    margin: 20px;
++    border: 1px solid #b8c6d4;
++    border-radius: 8px;
++    background-color: #f8fbff;
++}
+
+commit 6e5c759d6366d64971874669582dbc185cd5fdeb
+Author:     jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
+AuthorDate: 2026-12-06 17:33:46 +0000
+Commit:     jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
+CommitDate: 2026-12-06 17:33:46 +0000
+
+    lab3
+
+diff --git a/css-laboratory/lab3.html b/css-laboratory/lab3.html
+new file mode 100644
+index 0000000..3e91432
+--- /dev/null
++++ b/css-laboratory/lab3.html
+@@ -0,0 +1,20 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++    <link rel="stylesheet" href="style.css">
++</head>
++<body>
++    <h1">Main heading</h1>
++    <h2>1st section heading</h2>
++    <h2>2nd section heading</h2>
++    <p>1 paragraph</p>
++    <p>2nd paragraph</p>
++    <p>3rd paragraph</p>
++    <ul>
++        <li>hyperlink <a href="#">here</a></li>
++    </ul>
++</body>
++</html>
+\ No newline at end of file
+diff --git a/css-laboratory/style.css b/css-laboratory/style.css
+index b858a73..febc6d5 100644
+--- a/css-laboratory/style.css
++++ b/css-laboratory/style.css
+@@ -34,4 +34,40 @@ h2, h3 {
+ 
+ p {
+     font-size: 16px;
++}
++
++/*lab3 CSS*/
++body {
++    background-color: white;
++    font-family: Arial, sans-serif;
++}
++
++h1 {
++    font-size: 32px;
++    color: darkblue;
++    text-align: center;
++}
++
++h2 {
++    font-size: 22px;
++    color: darkgreen;
++}
++
++p {
++    font-size: 16px;
++    line-height: 1.6;
++}
++
++ul {
++    line-height: 1.8;
++}
++
++a {
++    color: darkgreen;
++    text-decoration: none;
++}
++
++a:hover {
++    color: darkblue;
++    text-decoration: underline;
+ }
+\ No newline at end of file
+
+commit ad8dee29e913eb4c25a0ff59c3383617b71baf90
+Author:     jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
+AuthorDate: 2026-12-06 17:09:17 +0000
+Commit:     jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
+CommitDate: 2026-12-06 17:09:17 +0000
+
+    lab2
+
+diff --git a/css-laboratory/lab2.html b/css-laboratory/lab2.html
+new file mode 100644
+index 0000000..d470afc
+--- /dev/null
++++ b/css-laboratory/lab2.html
+@@ -0,0 +1,22 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++    <link rel="stylesheet" href="style.css">
++</head>
++<body>
++    <h1 id="page-title"></h1>
++    <p></p>
++    <p></p>
++    <p></p>
++    <div class="card"></div>
++    <div class="card"></div>
++    <div class="card"></div>
++
++    <!--Reflection-->
++    <h2>Reflection</h2>
++    <p>.card is a class selecter so i can use it to design many different lines or elements in the HTML while the #page-title is an ID selecter so i can only use it for a specific element on the HTML file</p>
++</body>
++</html>
+\ No newline at end of file
+diff --git a/css-laboratory/style.css b/css-laboratory/style.css
+index c8d236b..b858a73 100644
+--- a/css-laboratory/style.css
++++ b/css-laboratory/style.css
+@@ -4,6 +4,34 @@ body {
+     padding: 20px;
+ }
+ 
++h1 {
++    color: navy;
++    text-transform: uppercase;
++}
++
++#page-title {
++    text-align: center;
++}
++
++.card {
++    background-color: #eeeeee;
++    padding: 15px;
++    margin: 10px;
++    border: 1px solid black;
++}
++
++.card p {
++    color: #444444;
++}
++
++.highlight {
++    color: crimson;
++}
++
++h2, h3 {
++    color: darkslateblue;
++}
++
+ p {
+     font-size: 16px;
+ }
+\ No newline at end of file
+
+commit 826ef4427ceb3cfd2432c64c46f399ea8df2e776
+Author:     jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
+AuthorDate: 2026-12-06 16:04:26 +0000
+Commit:     jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
+CommitDate: 2026-12-06 16:04:26 +0000
+
+    lab1
+
+diff --git a/css-laboratory/lab1.html b/css-laboratory/lab1.html
+new file mode 100644
+index 0000000..23e7f53
+--- /dev/null
++++ b/css-laboratory/lab1.html
+@@ -0,0 +1,26 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++
++    <link rel="stylesheet" href="style.css">
++
++    <style>
++        h1 {
++            color: darkblue;
++        }
++    </style>
++</head>
++<body>
++    <h1>My First CSS Page</h1>
++    <p style="color: red">while HTML is used  to create the structure, CSS is used to design the website.</p>
++    <p>You can do various things like change the color of texts, backgrounds, and even shapes that also requires CSS to be added in.</p>
++
++    <!--Reflection -->
++    <h2>Reflection</h2>
++    <p>The difference between inline, internal, and external CSS is that first inline has the css Code at the same line as the html code it is designing. Second, internal has the css code written in the same file as the html usually at the heading section using style tag. Finaly, external CSS has the CSS code written in a seperate CSS file that is linked to the html file.</p>
++    <p>I would use external CSS so that I would not need to repeat the same code for multiple pages with the same design, take for example the navigation bar, it uses the same style for all pages so it would be easier to just link the external CSS to all pages instead of copy pasting all the lines of CSS to all pages.</p>
++</body>
++</html>
+\ No newline at end of file
+diff --git a/css-laboratory/style.css b/css-laboratory/style.css
+new file mode 100644
+index 0000000..c8d236b
+--- /dev/null
++++ b/css-laboratory/style.css
+@@ -0,0 +1,9 @@
++body {
++    background-color: lightgray;
++    font-family: Arial, sans-serif;
++    padding: 20px;
++}
++
++p {
++    font-size: 16px;
++}
+\ No newline at end of file
+
+commit bf3679ff7f58cfb831f552d5a5da481f596a1912
+Author:     jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
+AuthorDate: 2026-11-10 06:26:40 +0000
+Commit:     jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
+CommitDate: 2026-11-10 06:26:40 +0000
+
+    added stuff
+
+diff --git a/cong-o.txt b/cong-o.txt
+index 257af85..c142631 100644
+--- a/cong-o.txt
++++ b/cong-o.txt
+@@ -260,3 +260,1107 @@ index 0000000..b407ac5
+ @@ -0,0 +1 @@
+ +# WebTech
+ \ No newline at end of file
++commit 61466245b08a1fd094623606cfac888c1fef9317
++Author:     jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
++AuthorDate: 2026-11-07 01:52:37 +0000
++Commit:     jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
++CommitDate: 2026-11-07 01:52:37 +0000
++
++    did initial student portfolio
++
++diff --git a/HTML-LAB/about.html b/HTML-LAB/about.html
++index c6ceee3..bf0771c 100644
++--- a/HTML-LAB/about.html
+++++ b/HTML-LAB/about.html
++@@ -13,8 +13,8 @@
++ 
++     <h1>
++         --------------------------<br>
++-        <b>MY PERSONAL PAGE</b><br>
++-        --------------------------
+++        <b>MY PERSONAL PAaGE</b><br>
+++ <hr>
++     </h1>
++     <h2>
++         Jehmar B. Cong-o
++diff --git a/HTML-LAB/formatting.html b/HTML-LAB/formatting.html
++index b995f21..1749630 100644
++--- a/HTML-LAB/formatting.html
+++++ b/HTML-LAB/formatting.html
++@@ -8,40 +8,48 @@
++ <body>
++ 
++     <P>
++-        this is no tag
+++        This is a default paragraph text
++     </P>
++     <p>
++-        <b>This is bold tag</b>
+++        &lt;b&gt; <b>This is bold tag used to highlight and make texts darker</b>
++     </p>
++     <p>
++-        <strong>This is strong tag</strong>
+++        &lt;strong&gt;<strong>This is strong tag</strong>
++     </p>
++     <p>
++-        <i>This is  i tag</i>
+++        &lt;i&gt;<i> This is  i tag</i>
++     </p>
++     <p>
++-        <em>this is em tag</em>
+++        &lt;em&gt;<em> this is em tag</em>
++     </p>
++     <p>
++-        <u>this us u tag</u>
+++        &lt;u&gt;<u> this us u tag</u>
++     </p>
++     <p>
++-        <mark> this is mark tag</mark>
+++        &lt;mark&gt; <mark>this is mark tag</mark>
++     </p>
++     <p>
++-        <small>this is small tag</small>
+++        &lt;small&gt; <small>this is small tag</small>
++     </p>
++     <p>
++-        <del> this is del tag</del>
+++        &lt;del&gt; <del>this is del tag</del>
++     </p>
++     <p>
++-        <ins>this is ings tag</ins>
+++        &lt;ins&gt; <ins>this is ings tag</ins>
++     </p>
++     <p>
++-        <sub> this is sub tag</sub>
+++        &lt;sub&gt; <sub>this is sub tag</sub>
++     </p>
++     <p>
++-        <sup>this is sup tag</sup>
+++        &lt;sup&gt; <sup>this is sup tag</sup>
+++    </p>
+++
+++    <p>
+++        <hr><b>challenge section</b><hr>
+++
+++        H20<br>
+++        E = mc2
+++
++     </p>
++     
++ </body>
++diff --git a/HTML-LAB/index.html b/HTML-LAB/index.html
++index eee320d..0fbbfde 100644
++--- a/HTML-LAB/index.html
+++++ b/HTML-LAB/index.html
++@@ -8,9 +8,9 @@
++ <body>  
++ 
++     <p>
++-        ================================<br>
+++        <hr>
++         <b>MY PERSONAL PAGE</b><br>
++-        ================================<br>
+++        <hr><br>
++     </p>
++     
++     <h1>
++diff --git a/HTML-LAB/lists.html b/HTML-LAB/lists.html
++new file mode 100644
++index 0000000..18ff43d
++--- /dev/null
+++++ b/HTML-LAB/lists.html
++@@ -0,0 +1,15 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++
+++    <p>
+++        <hr><b>Favorite Food</b><hr>
+++    </p>
+++    
+++</body>
+++</html>
++\ No newline at end of file
++diff --git a/cong-o.txt b/cong-o.txt
++new file mode 100644
++index 0000000..257af85
++--- /dev/null
+++++ b/cong-o.txt
++@@ -0,0 +1,262 @@
+++commit dca083cf542f3d84b3f3441f17eb45cc5a13451f
+++Author: jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
+++Date:   Thu Sep 24 01:51:26 2026 +0000
+++
+++    did stuff
+++
+++diff --git a/HTML-LAB/about.html b/HTML-LAB/about.html
+++index e69de29..c6ceee3 100644
+++--- a/HTML-LAB/about.html
++++++ b/HTML-LAB/about.html
+++@@ -0,0 +1,38 @@
++++<!DOCTYPE html>
++++<html lang="en">
++++<head>
++++    <title>
++++        Jehmar's Website
++++    </title>
++++    <meta charset="UTF-8">
++++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++++    <title>Document</title>
++++</head>
++++
++++<body>
++++
++++    <h1>
++++        --------------------------<br>
++++        <b>MY PERSONAL PAGE</b><br>
++++        --------------------------
++++    </h1>
++++    <h2>
++++        Jehmar B. Cong-o
++++    </h2>
++++    <p>
++++        Bachelor of Science in Information Technology 
++++    </p>
++++    <p>
++++        About me<br>
++++        -----------<br>
++++        I am a student of the University of the Cordillieras, Technology has always been my interest and I think that taking a career that involves it will benifit me so much in the long run
++++    </p>
++++    <p>
++++        My Hobbies<br>
++++        -----------<br>
++++        I enjoy playing online games, reading manwhua, and from time to time I like to study programming.
++++        Right now I am currently making a 2d game from java, although My progress is really slow.
++++    </p>
++++
++++</body>
++++</html>
+++\ No newline at end of file
+++diff --git a/HTML-LAB/formatting.html b/HTML-LAB/formatting.html
+++index 59d753d..b995f21 100644
+++--- a/HTML-LAB/formatting.html
++++++ b/HTML-LAB/formatting.html
+++@@ -6,6 +6,43 @@
+++     <title>Document</title>
+++ </head>
+++ <body>
++++
++++    <P>
++++        this is no tag
++++    </P>
++++    <p>
++++        <b>This is bold tag</b>
++++    </p>
++++    <p>
++++        <strong>This is strong tag</strong>
++++    </p>
++++    <p>
++++        <i>This is  i tag</i>
++++    </p>
++++    <p>
++++        <em>this is em tag</em>
++++    </p>
++++    <p>
++++        <u>this us u tag</u>
++++    </p>
++++    <p>
++++        <mark> this is mark tag</mark>
++++    </p>
++++    <p>
++++        <small>this is small tag</small>
++++    </p>
++++    <p>
++++        <del> this is del tag</del>
++++    </p>
++++    <p>
++++        <ins>this is ings tag</ins>
++++    </p>
++++    <p>
++++        <sub> this is sub tag</sub>
++++    </p>
++++    <p>
++++        <sup>this is sup tag</sup>
++++    </p>
+++     
+++ </body>
+++ </html>
+++\ No newline at end of file
+++
+++commit e06ad235d9216c4257c904b6712d03302536d77e
+++Author: jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
+++Date:   Thu Sep 24 08:54:54 2026 +0800
+++
+++    Add files via upload
+++
+++diff --git a/HTML-LAB/LabAct2 - Coteng, Cedrick.py b/HTML-LAB/LabAct2 - Coteng, Cedrick.py
+++new file mode 100644
+++index 0000000..0e7054b
+++--- /dev/null
++++++ b/HTML-LAB/LabAct2 - Coteng, Cedrick.py	
+++@@ -0,0 +1,56 @@
++++lbs = 50
++++kg = lbs * 0.453592
++++
++++print("Pounds:", lbs)
++++print("Kilograms:", kg)
++++
++++# Miles to Kilometers
++++mi = 10
++++km = mi * 1.60934
++++
++++print("Miles:", mi)
++++print("Kilometers:", km)
++++
++++# Fahrenheit to Celsius
++++fahrenheit = 86
++++celsius = (fahrenheit - 32) * 5 / 9
++++
++++print("Fahrenheit:", fahrenheit)
++++print("Celsius:", celsius)
++++
++++# Average age of 10 students
++++age1 = 15
++++age2 = 16
++++age3 = 15
++++age4 = 17
++++age5 = 16
++++age6 = 15
++++age7 = 16
++++age8 = 17
++++age9 = 15
++++age10 = 16
++++
++++average = (age1 + age2 + age3 + age4 + age5 + age6 + age7 + age8 + age9 + age10) / 10
++++
++++print("\nAges of the students:")
++++print(age1, age2, age3, age4, age5)
++++print(age6, age7, age8, age9, age10)
++++print("Average age:", average)
++++
++++# Fantasy story
++++hero = "Luna"
++++sword = "Moon Sword"
++++dragon = "Ember"
++++potion = "Healing Potion"
++++spell = "Fireball"
++++
++++story = """
++++Once upon a time, """ + hero + """ went into a dark forest.
++++She carried the """ + sword + """ and met a dragon named """ + dragon + """.
++++The dragon was angry, so Luna drank a """ + potion + """.
++++Then she used the """ + spell + """ and defeated the dragon.
++++Luna became a hero and lived happily ever after.
++++"""
++++
++++print("\nFantasy Story:")
++++print(story)
+++\ No newline at end of file
+++diff --git a/HTML-LAB/Untitled-1.py b/HTML-LAB/Untitled-1.py
+++new file mode 100644
+++index 0000000..f128db7
+++--- /dev/null
++++++ b/HTML-LAB/Untitled-1.py
+++@@ -0,0 +1,5 @@
++++print(" age = 12")
++++student_age = 12
++++print(f"Student Age is {student_age}")
++++age = 12
++++print(age)
+++\ No newline at end of file
+++diff --git a/HTML-LAB/about.html b/HTML-LAB/about.html
+++new file mode 100644
+++index 0000000..e69de29
+++diff --git a/HTML-LAB/contact.html b/HTML-LAB/contact.html
+++new file mode 100644
+++index 0000000..e69de29
+++diff --git a/HTML-LAB/formatting.html b/HTML-LAB/formatting.html
+++new file mode 100644
+++index 0000000..59d753d
+++--- /dev/null
++++++ b/HTML-LAB/formatting.html
+++@@ -0,0 +1,11 @@
++++<!DOCTYPE html>
++++<html lang="en">
++++<head>
++++    <meta charset="UTF-8">
++++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++++    <title>Document</title>
++++</head>
++++<body>
++++    
++++</body>
++++</html>
+++\ No newline at end of file
+++diff --git a/HTML-LAB/index.html b/HTML-LAB/index.html
+++new file mode 100644
+++index 0000000..eee320d
+++--- /dev/null
++++++ b/HTML-LAB/index.html
+++@@ -0,0 +1,36 @@
++++<html>
++++<head>
++++    <title>
++++        TITLE NG HTML NA TO
++++    </title>
++++</head>
++++
++++<body>  
++++
++++    <p>
++++        ================================<br>
++++        <b>MY PERSONAL PAGE</b><br>
++++        ================================<br>
++++    </p>
++++    
++++    <h1>
++++        Jehmar B. Cong-o
++++    </h1>
++++    <h2>
++++        Bachelor of Science in Information Technology
++++    </h2>
++++    <p>
++++        <b>About Me</b> <br>
++++        ------------<br>
++++        I am a student of the University of the Cordilleras CITCS webTechnology track. I am knowlegle in java Java and Python.
++++        get more info from me portfolio <a href="https://jehmarcongostudent-alt.github.io/CC1-Online-Portfolio/">here</a>
++++        <br>
++++        <br>
++++        <b>My hobbies</b><br>
++++        ---------------<br>
++++        I like to watch anime, and read manwhua. From time to time I also try to develope a game ive been making for fun.
++++    </p>
++++
++++</body>
++++</html>
++++
+++
+++commit 3badb0b8a5c3de7f51080d42de59a476a933833c
+++Author: jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
+++Date:   Sat Sep 19 09:48:54 2026 +0800
+++
+++    Initial commit
+++
+++diff --git a/README.md b/README.md
+++new file mode 100644
+++index 0000000..b407ac5
+++--- /dev/null
++++++ b/README.md
+++@@ -0,0 +1 @@
++++# WebTech
+++\ No newline at end of file
++diff --git a/emmet-laboratory/01-basic.html b/emmet-laboratory/01-basic.html
++new file mode 100644
++index 0000000..587716c
++--- /dev/null
+++++ b/emmet-laboratory/01-basic.html
++@@ -0,0 +1,20 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++    
+++    <h1>One</h1>
+++    <h2>Two</h2>
+++    <p>Three</p>
+++    <div>One</div>
+++    <header>One</header>
+++    <nav>One</nav>
+++    <main>One</main>
+++    <footer>One</footer>
+++
+++</body>
+++</html>
++\ No newline at end of file
++diff --git a/emmet-laboratory/02-class-ids.html b/emmet-laboratory/02-class-ids.html
++new file mode 100644
++index 0000000..cb6f45a
++--- /dev/null
+++++ b/emmet-laboratory/02-class-ids.html
++@@ -0,0 +1,88 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++    
+++    <p class="introduction"></p>
+++
+++    <div id="container"></div>
+++
+++    <div class="card featured"></div>
+++
+++    <section id="about" class="content-sect"></section>
+++
+++    <header class="site-header"></header>
+++
+++    <nav id="main-nav"></nav>
+++
+++    <main class="content"></main>
+++
+++    <section id="about"></section>
+++
+++    <footer class="site-footer"></footer>
+++
+++    
+++    <!-- Part 4 -->
+++    <ul>
+++        <li></li>
+++    </ul>
+++
+++    <nav>
+++        <ul>
+++            <li></li>
+++        </ul>
+++    </nav>
+++
+++    <nav>
+++        <ul>
+++            <li></li>
+++            <li></li>
+++            <li></li>
+++            <li></li>
+++            <li></li>
+++        </ul>
+++    </nav>
+++
+++    <!--B-->
+++    <h1></h1>
+++    <p></p>
+++
+++    <h1></h1>
+++    <h2></h2>
+++    <p></p>
+++    <p></p>
+++
+++    <!--C-->
+++    <li></li>
+++    <li></li>
+++    <li></li>
+++    <li></li>
+++    <li></li>
+++
+++    <div></div>
+++    <div></div>
+++    <div></div>
+++
+++    <p></p>
+++    <p></p>
+++    <p></p>
+++    <p></p>
+++    <p></p>
+++
+++    <!--Part 5-->
+++    <h1>Web Technologies</h1>
+++
+++    <p>Welcome to my webpage</p>
+++
+++    <h1>My Web Developement Journey</h1>
+++
+++    <p>I am learning HTML, CSS JavaScript, and web developement.</p>
+++
+++    
+++
+++</body>
+++</html>
++\ No newline at end of file
++diff --git a/emmet-laboratory/03-navigation.html b/emmet-laboratory/03-navigation.html
++new file mode 100644
++index 0000000..4312900
++--- /dev/null
+++++ b/emmet-laboratory/03-navigation.html
++@@ -0,0 +1,82 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++
+++    <ul>
+++        <li class="item1"></li>
+++        <li class="item2"></li>
+++        <li class="item3"></li>
+++        <li class="item4"></li>
+++        <li class="item5"></li>
+++    </ul>
+++
+++    <ul>
+++        <li>Menu 1</li>
+++        <li>Menu 2</li>
+++        <li>Menu 3</li>
+++        <li>Menu 4</li>
+++        <li>Menu 5</li>
+++    </ul>
+++
+++    <!--Challenge-->
+++    <nav>
+++        <ul>
+++            <li>Home</li>
+++            <li>About</li>
+++            <li>Services</li>
+++            <li>Projects</li>
+++            <li>Contacts</li>
+++        </ul>
+++    </nav>
+++
+++    <!--Part 7-->
+++    <nav>
+++        <ul>
+++            <li><a href=""></a></li>
+++            <li><a href=""></a></li>
+++            <li><a href=""></a></li>
+++            <li><a href=""></a></li>
+++            <li><a href=""></a></li>
+++        </ul>
+++    </nav>
+++
+++    <nav>
+++        <ul>
+++            <li><a href="">Menu 1</a></li>
+++            <li><a href="">Menu 2</a></li>
+++            <li><a href="">Menu 3</a></li>
+++            <li><a href="">Menu 4</a></li>
+++            <li><a href="">Menu 5</a></li>
+++        </ul>
+++    </nav>
+++
+++    <!--Challenge-->
+++    <nav>
+++        <ul>
+++            <li>Home</li>
+++            <li>About</li>
+++            <li>Portfolio</li>
+++            <li>Services</li>
+++            <li>Contact</li>
+++        </ul>
+++    </nav>
+++
+++    <!--Part 8-->
+++    <input type="text">
+++
+++    <input type="text" placeholder="Enter your name">
+++
+++    <img src="images/profile.jpg" alt="Profile Photo">
+++
+++    <a href="https:www.google.com">Google</a>
+++
+++
+++    
+++
+++</body>
+++</html>
++\ No newline at end of file
++diff --git a/emmet-laboratory/04-form.html b/emmet-laboratory/04-form.html
++new file mode 100644
++index 0000000..199c0b8
++--- /dev/null
+++++ b/emmet-laboratory/04-form.html
++@@ -0,0 +1,43 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++
+++    <input type="text" class="text" placeholder="">
+++    
+++    <input type="email" name="email" id="email" placeholder="Email">
+++
+++    <input type="password" name="" id="">
+++
+++    <input type="checkbox" name="" id="">
+++
+++    <input type="radio" name="" id="">
+++
+++    <input type="submit" value="">
+++
+++    <!--Challenge-->
+++    <p>CHALLENG</p><br><br>
+++    <p><b>Student Registration Form</b><br></p>
+++
+++    <input type="text" name="student_id" id="student_id" placeholder="Student ID"><br>
+++    <input type="text" name="full_name" id="full_name" placeholder="Full Name"><br>
+++    <input type="email" name="email" id="email" placeholder="Email"><br>
+++    <input type="password" name="password" id="password" placeholder="Password">
+++    <p>Select Gender:</p>
+++    <input type="radio" name="gender" id="male">
+++    <label for="male">Male</label>
+++    <input type="radio" name="gender" id="female">
+++    <label for="female">Female</label><br>
+++    <input type="text" name="course" id="course" placeholder="Course"><br>
+++    <input type="text" name="hobbies" id="hobbies" placeholder="hobbies"><br>
+++    <input type="text" name="address" id="address" placeholder="address">
+++    <input type="submit" value="submit">
+++    
+++
+++
+++</body>
+++</html>
++\ No newline at end of file
++diff --git a/emmet-laboratory/05-semantic.html b/emmet-laboratory/05-semantic.html
++new file mode 100644
++index 0000000..860d020
++--- /dev/null
+++++ b/emmet-laboratory/05-semantic.html
++@@ -0,0 +1,56 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++    <!--Use Emmet to generate this structure-->
+++    <header></header>
+++    <nav></nav>
+++    <main></main>
+++    <section></section>
+++    <article></article>
+++    <aside></aside>
+++    <footer></footer>
+++
+++    <!--challenge-->
+++    <header>
+++        <h1>header</h1>
+++    </header>
+++    <nav>
+++        <ul>
+++            <li><a href="">one</a></li>
+++            <li><a href="">two</a></li>
+++            <li><a href="">three</a></li>
+++            <li><a href="">four</a></li>
+++        </ul>
+++    </nav>
+++    <main>
+++        <section>
+++            <article></article>
+++        </section>
+++    </main>
+++    <footer>
+++        <p></p>
+++    </footer>
+++
+++    <!--Part 11-->
+++    <div class="container">
+++        <header>
+++            <h1>My Portfolio</h1>
+++            <p>Web Developer</p>
+++            <nav>
+++                <ul>
+++                    <li><a href="">Menu 1</a></li>
+++                    <li><a href="">Menu 2</a></li>
+++                    <li><a href="">Menu 3</a></li>
+++                    <li><a href="">Menu 4</a></li>
+++                </ul>
+++            </nav>
+++        </header>
+++    </div>
+++
+++</body>
+++</html>
++\ No newline at end of file
++diff --git a/emmet-laboratory/index.html b/emmet-laboratory/index.html
++new file mode 100644
++index 0000000..d01f779
++--- /dev/null
+++++ b/emmet-laboratory/index.html
++@@ -0,0 +1,11 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++    
+++</body>
+++</html>
++\ No newline at end of file
++diff --git a/emmet-laboratory/portfolio.html b/emmet-laboratory/portfolio.html
++new file mode 100644
++index 0000000..4877778
++--- /dev/null
+++++ b/emmet-laboratory/portfolio.html
++@@ -0,0 +1,92 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++    
+++    <!--Header and navbar-->
+++    <Header>
+++        <h>Jehmar B. Cong-o</h>
+++        <p>CITCS student on UC</p>
+++        <nav>
+++            <ul>
+++                <li>Home</li>
+++                <li>About</li>
+++                <li>Skills</li>
+++                <li>Projects</li>
+++                <li>Contact</li>
+++            </ul>
+++        </nav>
+++    </Header>
+++
+++    <!--About Section-->
+++    <section id="about">
+++        <h2>About Me</h2>
+++        <div class="about-content">
+++            <img src="https://placeholder.com" alt="Profile Page Picture" class="profile-img">
+++            <div class="bio">
+++                <p>I was born in Baguio, studied at Baguio, and now I am a college student at UC.</p>
+++            </div>
+++        </div>
+++    </section>
+++
+++    <!--Skills secrion-->
+++    <section id="skills">
+++        <h2>Skills</h2>
+++        <ul class="skills-list">
+++            <li>HTML</li>
+++            <li>CSS</li>
+++            <li>Java</li>
+++            <li>Phyton</li>
+++            <li>SQL</li>
+++            <li>Git</li>
+++        </ul>
+++    </section>
+++
+++    <section id="projects">
+++        <h2>Projects</h2>
+++        <div class="project-grid">
+++            <div class="project-card">
+++                <h3>Project 1</h3>
+++                <p></p>
+++                <a href="">Link</a>
+++            </div>
+++            <div class="project-card">
+++                <h3>Project 2</h3>
+++                <p></p>
+++                <a href="">Link</a>
+++            </div>
+++            <div class="project-card">
+++                <h3>Project 3</h3>
+++                <p></p>
+++                <a href="">Link</a>
+++            </div>
+++        </div>
+++    </section>
+++
+++    <!--Contact section-->
+++    <section id="contact">
+++        <h2>Contact Me</h2>
+++        <form action="" class="contact-form">
+++            <div class="form-group"><label for=""></label><input type="text"></div>
+++            <div class="form-group"><label for=""></label><input type="text"></div>
+++            <div class="form-group"><label for=""></label><input type="text"></div>
+++            <div class="form-group"><label for=""></label><textarea name="" id=""></textarea><button type="submit">Submit</button></div>
+++        </form>
+++    </section>
+++
+++    <footer>
+++        <p>&copy; 2026 Jehmar B. Cong-o</p>
+++    </footer>
+++
+++
+++
+++
+++
+++
+++
+++</body>
+++</html>
++\ No newline at end of file
++
++commit dca083cf542f3d84b3f3441f17eb45cc5a13451f
++Author:     jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
++AuthorDate: 2026-09-24 01:51:26 +0000
++Commit:     jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
++CommitDate: 2026-09-24 01:51:26 +0000
++
++    did stuff
++
++diff --git a/HTML-LAB/about.html b/HTML-LAB/about.html
++index e69de29..c6ceee3 100644
++--- a/HTML-LAB/about.html
+++++ b/HTML-LAB/about.html
++@@ -0,0 +1,38 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <title>
+++        Jehmar's Website
+++    </title>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++
+++<body>
+++
+++    <h1>
+++        --------------------------<br>
+++        <b>MY PERSONAL PAGE</b><br>
+++        --------------------------
+++    </h1>
+++    <h2>
+++        Jehmar B. Cong-o
+++    </h2>
+++    <p>
+++        Bachelor of Science in Information Technology 
+++    </p>
+++    <p>
+++        About me<br>
+++        -----------<br>
+++        I am a student of the University of the Cordillieras, Technology has always been my interest and I think that taking a career that involves it will benifit me so much in the long run
+++    </p>
+++    <p>
+++        My Hobbies<br>
+++        -----------<br>
+++        I enjoy playing online games, reading manwhua, and from time to time I like to study programming.
+++        Right now I am currently making a 2d game from java, although My progress is really slow.
+++    </p>
+++
+++</body>
+++</html>
++\ No newline at end of file
++diff --git a/HTML-LAB/formatting.html b/HTML-LAB/formatting.html
++index 59d753d..b995f21 100644
++--- a/HTML-LAB/formatting.html
+++++ b/HTML-LAB/formatting.html
++@@ -6,6 +6,43 @@
++     <title>Document</title>
++ </head>
++ <body>
+++
+++    <P>
+++        this is no tag
+++    </P>
+++    <p>
+++        <b>This is bold tag</b>
+++    </p>
+++    <p>
+++        <strong>This is strong tag</strong>
+++    </p>
+++    <p>
+++        <i>This is  i tag</i>
+++    </p>
+++    <p>
+++        <em>this is em tag</em>
+++    </p>
+++    <p>
+++        <u>this us u tag</u>
+++    </p>
+++    <p>
+++        <mark> this is mark tag</mark>
+++    </p>
+++    <p>
+++        <small>this is small tag</small>
+++    </p>
+++    <p>
+++        <del> this is del tag</del>
+++    </p>
+++    <p>
+++        <ins>this is ings tag</ins>
+++    </p>
+++    <p>
+++        <sub> this is sub tag</sub>
+++    </p>
+++    <p>
+++        <sup>this is sup tag</sup>
+++    </p>
++     
++ </body>
++ </html>
++\ No newline at end of file
++
++commit e06ad235d9216c4257c904b6712d03302536d77e
++Author:     jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
++AuthorDate: 2026-09-24 08:54:54 +0800
++Commit:     GitHub <noreply@github.com>
++CommitDate: 2026-09-24 08:54:54 +0800
++
++    Add files via upload
++
++diff --git a/HTML-LAB/LabAct2 - Coteng, Cedrick.py b/HTML-LAB/LabAct2 - Coteng, Cedrick.py
++new file mode 100644
++index 0000000..0e7054b
++--- /dev/null
+++++ b/HTML-LAB/LabAct2 - Coteng, Cedrick.py	
++@@ -0,0 +1,56 @@
+++lbs = 50
+++kg = lbs * 0.453592
+++
+++print("Pounds:", lbs)
+++print("Kilograms:", kg)
+++
+++# Miles to Kilometers
+++mi = 10
+++km = mi * 1.60934
+++
+++print("Miles:", mi)
+++print("Kilometers:", km)
+++
+++# Fahrenheit to Celsius
+++fahrenheit = 86
+++celsius = (fahrenheit - 32) * 5 / 9
+++
+++print("Fahrenheit:", fahrenheit)
+++print("Celsius:", celsius)
+++
+++# Average age of 10 students
+++age1 = 15
+++age2 = 16
+++age3 = 15
+++age4 = 17
+++age5 = 16
+++age6 = 15
+++age7 = 16
+++age8 = 17
+++age9 = 15
+++age10 = 16
+++
+++average = (age1 + age2 + age3 + age4 + age5 + age6 + age7 + age8 + age9 + age10) / 10
+++
+++print("\nAges of the students:")
+++print(age1, age2, age3, age4, age5)
+++print(age6, age7, age8, age9, age10)
+++print("Average age:", average)
+++
+++# Fantasy story
+++hero = "Luna"
+++sword = "Moon Sword"
+++dragon = "Ember"
+++potion = "Healing Potion"
+++spell = "Fireball"
+++
+++story = """
+++Once upon a time, """ + hero + """ went into a dark forest.
+++She carried the """ + sword + """ and met a dragon named """ + dragon + """.
+++The dragon was angry, so Luna drank a """ + potion + """.
+++Then she used the """ + spell + """ and defeated the dragon.
+++Luna became a hero and lived happily ever after.
+++"""
+++
+++print("\nFantasy Story:")
+++print(story)
++\ No newline at end of file
++diff --git a/HTML-LAB/Untitled-1.py b/HTML-LAB/Untitled-1.py
++new file mode 100644
++index 0000000..f128db7
++--- /dev/null
+++++ b/HTML-LAB/Untitled-1.py
++@@ -0,0 +1,5 @@
+++print(" age = 12")
+++student_age = 12
+++print(f"Student Age is {student_age}")
+++age = 12
+++print(age)
++\ No newline at end of file
++diff --git a/HTML-LAB/about.html b/HTML-LAB/about.html
++new file mode 100644
++index 0000000..e69de29
++diff --git a/HTML-LAB/contact.html b/HTML-LAB/contact.html
++new file mode 100644
++index 0000000..e69de29
++diff --git a/HTML-LAB/formatting.html b/HTML-LAB/formatting.html
++new file mode 100644
++index 0000000..59d753d
++--- /dev/null
+++++ b/HTML-LAB/formatting.html
++@@ -0,0 +1,11 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++    
+++</body>
+++</html>
++\ No newline at end of file
++diff --git a/HTML-LAB/index.html b/HTML-LAB/index.html
++new file mode 100644
++index 0000000..eee320d
++--- /dev/null
+++++ b/HTML-LAB/index.html
++@@ -0,0 +1,36 @@
+++<html>
+++<head>
+++    <title>
+++        TITLE NG HTML NA TO
+++    </title>
+++</head>
+++
+++<body>  
+++
+++    <p>
+++        ================================<br>
+++        <b>MY PERSONAL PAGE</b><br>
+++        ================================<br>
+++    </p>
+++    
+++    <h1>
+++        Jehmar B. Cong-o
+++    </h1>
+++    <h2>
+++        Bachelor of Science in Information Technology
+++    </h2>
+++    <p>
+++        <b>About Me</b> <br>
+++        ------------<br>
+++        I am a student of the University of the Cordilleras CITCS webTechnology track. I am knowlegle in java Java and Python.
+++        get more info from me portfolio <a href="https://jehmarcongostudent-alt.github.io/CC1-Online-Portfolio/">here</a>
+++        <br>
+++        <br>
+++        <b>My hobbies</b><br>
+++        ---------------<br>
+++        I like to watch anime, and read manwhua. From time to time I also try to develope a game ive been making for fun.
+++    </p>
+++
+++</body>
+++</html>
+++
++
++commit 3badb0b8a5c3de7f51080d42de59a476a933833c
++Author:     jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
++AuthorDate: 2026-09-19 09:48:54 +0800
++Commit:     GitHub <noreply@github.com>
++CommitDate: 2026-09-19 09:48:54 +0800
++
++    Initial commit
++
++diff --git a/README.md b/README.md
++new file mode 100644
++index 0000000..b407ac5
++--- /dev/null
+++++ b/README.md
++@@ -0,0 +1 @@
+++# WebTech
++\ No newline at end of file
+
+commit 61466245b08a1fd094623606cfac888c1fef9317
+Author:     jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
+AuthorDate: 2026-11-07 01:52:37 +0000
+Commit:     jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
+CommitDate: 2026-11-07 01:52:37 +0000
+
+    did initial student portfolio
+
+diff --git a/HTML-LAB/about.html b/HTML-LAB/about.html
+index c6ceee3..bf0771c 100644
+--- a/HTML-LAB/about.html
++++ b/HTML-LAB/about.html
+@@ -13,8 +13,8 @@
+ 
+     <h1>
+         --------------------------<br>
+-        <b>MY PERSONAL PAGE</b><br>
+-        --------------------------
++        <b>MY PERSONAL PAaGE</b><br>
++ <hr>
+     </h1>
+     <h2>
+         Jehmar B. Cong-o
+diff --git a/HTML-LAB/formatting.html b/HTML-LAB/formatting.html
+index b995f21..1749630 100644
+--- a/HTML-LAB/formatting.html
++++ b/HTML-LAB/formatting.html
+@@ -8,40 +8,48 @@
+ <body>
+ 
+     <P>
+-        this is no tag
++        This is a default paragraph text
+     </P>
+     <p>
+-        <b>This is bold tag</b>
++        &lt;b&gt; <b>This is bold tag used to highlight and make texts darker</b>
+     </p>
+     <p>
+-        <strong>This is strong tag</strong>
++        &lt;strong&gt;<strong>This is strong tag</strong>
+     </p>
+     <p>
+-        <i>This is  i tag</i>
++        &lt;i&gt;<i> This is  i tag</i>
+     </p>
+     <p>
+-        <em>this is em tag</em>
++        &lt;em&gt;<em> this is em tag</em>
+     </p>
+     <p>
+-        <u>this us u tag</u>
++        &lt;u&gt;<u> this us u tag</u>
+     </p>
+     <p>
+-        <mark> this is mark tag</mark>
++        &lt;mark&gt; <mark>this is mark tag</mark>
+     </p>
+     <p>
+-        <small>this is small tag</small>
++        &lt;small&gt; <small>this is small tag</small>
+     </p>
+     <p>
+-        <del> this is del tag</del>
++        &lt;del&gt; <del>this is del tag</del>
+     </p>
+     <p>
+-        <ins>this is ings tag</ins>
++        &lt;ins&gt; <ins>this is ings tag</ins>
+     </p>
+     <p>
+-        <sub> this is sub tag</sub>
++        &lt;sub&gt; <sub>this is sub tag</sub>
+     </p>
+     <p>
+-        <sup>this is sup tag</sup>
++        &lt;sup&gt; <sup>this is sup tag</sup>
++    </p>
++
++    <p>
++        <hr><b>challenge section</b><hr>
++
++        H20<br>
++        E = mc2
++
+     </p>
+     
+ </body>
+diff --git a/HTML-LAB/index.html b/HTML-LAB/index.html
+index eee320d..0fbbfde 100644
+--- a/HTML-LAB/index.html
++++ b/HTML-LAB/index.html
+@@ -8,9 +8,9 @@
+ <body>  
+ 
+     <p>
+-        ================================<br>
++        <hr>
+         <b>MY PERSONAL PAGE</b><br>
+-        ================================<br>
++        <hr><br>
+     </p>
+     
+     <h1>
+diff --git a/HTML-LAB/lists.html b/HTML-LAB/lists.html
+new file mode 100644
+index 0000000..18ff43d
+--- /dev/null
++++ b/HTML-LAB/lists.html
+@@ -0,0 +1,15 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++
++    <p>
++        <hr><b>Favorite Food</b><hr>
++    </p>
++    
++</body>
++</html>
+\ No newline at end of file
+diff --git a/cong-o.txt b/cong-o.txt
+new file mode 100644
+index 0000000..257af85
+--- /dev/null
++++ b/cong-o.txt
+@@ -0,0 +1,262 @@
++commit dca083cf542f3d84b3f3441f17eb45cc5a13451f
++Author: jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
++Date:   Thu Sep 24 01:51:26 2026 +0000
++
++    did stuff
++
++diff --git a/HTML-LAB/about.html b/HTML-LAB/about.html
++index e69de29..c6ceee3 100644
++--- a/HTML-LAB/about.html
+++++ b/HTML-LAB/about.html
++@@ -0,0 +1,38 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <title>
+++        Jehmar's Website
+++    </title>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++
+++<body>
+++
+++    <h1>
+++        --------------------------<br>
+++        <b>MY PERSONAL PAGE</b><br>
+++        --------------------------
+++    </h1>
+++    <h2>
+++        Jehmar B. Cong-o
+++    </h2>
+++    <p>
+++        Bachelor of Science in Information Technology 
+++    </p>
+++    <p>
+++        About me<br>
+++        -----------<br>
+++        I am a student of the University of the Cordillieras, Technology has always been my interest and I think that taking a career that involves it will benifit me so much in the long run
+++    </p>
+++    <p>
+++        My Hobbies<br>
+++        -----------<br>
+++        I enjoy playing online games, reading manwhua, and from time to time I like to study programming.
+++        Right now I am currently making a 2d game from java, although My progress is really slow.
+++    </p>
+++
+++</body>
+++</html>
++\ No newline at end of file
++diff --git a/HTML-LAB/formatting.html b/HTML-LAB/formatting.html
++index 59d753d..b995f21 100644
++--- a/HTML-LAB/formatting.html
+++++ b/HTML-LAB/formatting.html
++@@ -6,6 +6,43 @@
++     <title>Document</title>
++ </head>
++ <body>
+++
+++    <P>
+++        this is no tag
+++    </P>
+++    <p>
+++        <b>This is bold tag</b>
+++    </p>
+++    <p>
+++        <strong>This is strong tag</strong>
+++    </p>
+++    <p>
+++        <i>This is  i tag</i>
+++    </p>
+++    <p>
+++        <em>this is em tag</em>
+++    </p>
+++    <p>
+++        <u>this us u tag</u>
+++    </p>
+++    <p>
+++        <mark> this is mark tag</mark>
+++    </p>
+++    <p>
+++        <small>this is small tag</small>
+++    </p>
+++    <p>
+++        <del> this is del tag</del>
+++    </p>
+++    <p>
+++        <ins>this is ings tag</ins>
+++    </p>
+++    <p>
+++        <sub> this is sub tag</sub>
+++    </p>
+++    <p>
+++        <sup>this is sup tag</sup>
+++    </p>
++     
++ </body>
++ </html>
++\ No newline at end of file
++
++commit e06ad235d9216c4257c904b6712d03302536d77e
++Author: jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
++Date:   Thu Sep 24 08:54:54 2026 +0800
++
++    Add files via upload
++
++diff --git a/HTML-LAB/LabAct2 - Coteng, Cedrick.py b/HTML-LAB/LabAct2 - Coteng, Cedrick.py
++new file mode 100644
++index 0000000..0e7054b
++--- /dev/null
+++++ b/HTML-LAB/LabAct2 - Coteng, Cedrick.py	
++@@ -0,0 +1,56 @@
+++lbs = 50
+++kg = lbs * 0.453592
+++
+++print("Pounds:", lbs)
+++print("Kilograms:", kg)
+++
+++# Miles to Kilometers
+++mi = 10
+++km = mi * 1.60934
+++
+++print("Miles:", mi)
+++print("Kilometers:", km)
+++
+++# Fahrenheit to Celsius
+++fahrenheit = 86
+++celsius = (fahrenheit - 32) * 5 / 9
+++
+++print("Fahrenheit:", fahrenheit)
+++print("Celsius:", celsius)
+++
+++# Average age of 10 students
+++age1 = 15
+++age2 = 16
+++age3 = 15
+++age4 = 17
+++age5 = 16
+++age6 = 15
+++age7 = 16
+++age8 = 17
+++age9 = 15
+++age10 = 16
+++
+++average = (age1 + age2 + age3 + age4 + age5 + age6 + age7 + age8 + age9 + age10) / 10
+++
+++print("\nAges of the students:")
+++print(age1, age2, age3, age4, age5)
+++print(age6, age7, age8, age9, age10)
+++print("Average age:", average)
+++
+++# Fantasy story
+++hero = "Luna"
+++sword = "Moon Sword"
+++dragon = "Ember"
+++potion = "Healing Potion"
+++spell = "Fireball"
+++
+++story = """
+++Once upon a time, """ + hero + """ went into a dark forest.
+++She carried the """ + sword + """ and met a dragon named """ + dragon + """.
+++The dragon was angry, so Luna drank a """ + potion + """.
+++Then she used the """ + spell + """ and defeated the dragon.
+++Luna became a hero and lived happily ever after.
+++"""
+++
+++print("\nFantasy Story:")
+++print(story)
++\ No newline at end of file
++diff --git a/HTML-LAB/Untitled-1.py b/HTML-LAB/Untitled-1.py
++new file mode 100644
++index 0000000..f128db7
++--- /dev/null
+++++ b/HTML-LAB/Untitled-1.py
++@@ -0,0 +1,5 @@
+++print(" age = 12")
+++student_age = 12
+++print(f"Student Age is {student_age}")
+++age = 12
+++print(age)
++\ No newline at end of file
++diff --git a/HTML-LAB/about.html b/HTML-LAB/about.html
++new file mode 100644
++index 0000000..e69de29
++diff --git a/HTML-LAB/contact.html b/HTML-LAB/contact.html
++new file mode 100644
++index 0000000..e69de29
++diff --git a/HTML-LAB/formatting.html b/HTML-LAB/formatting.html
++new file mode 100644
++index 0000000..59d753d
++--- /dev/null
+++++ b/HTML-LAB/formatting.html
++@@ -0,0 +1,11 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++    
+++</body>
+++</html>
++\ No newline at end of file
++diff --git a/HTML-LAB/index.html b/HTML-LAB/index.html
++new file mode 100644
++index 0000000..eee320d
++--- /dev/null
+++++ b/HTML-LAB/index.html
++@@ -0,0 +1,36 @@
+++<html>
+++<head>
+++    <title>
+++        TITLE NG HTML NA TO
+++    </title>
+++</head>
+++
+++<body>  
+++
+++    <p>
+++        ================================<br>
+++        <b>MY PERSONAL PAGE</b><br>
+++        ================================<br>
+++    </p>
+++    
+++    <h1>
+++        Jehmar B. Cong-o
+++    </h1>
+++    <h2>
+++        Bachelor of Science in Information Technology
+++    </h2>
+++    <p>
+++        <b>About Me</b> <br>
+++        ------------<br>
+++        I am a student of the University of the Cordilleras CITCS webTechnology track. I am knowlegle in java Java and Python.
+++        get more info from me portfolio <a href="https://jehmarcongostudent-alt.github.io/CC1-Online-Portfolio/">here</a>
+++        <br>
+++        <br>
+++        <b>My hobbies</b><br>
+++        ---------------<br>
+++        I like to watch anime, and read manwhua. From time to time I also try to develope a game ive been making for fun.
+++    </p>
+++
+++</body>
+++</html>
+++
++
++commit 3badb0b8a5c3de7f51080d42de59a476a933833c
++Author: jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
++Date:   Sat Sep 19 09:48:54 2026 +0800
++
++    Initial commit
++
++diff --git a/README.md b/README.md
++new file mode 100644
++index 0000000..b407ac5
++--- /dev/null
+++++ b/README.md
++@@ -0,0 +1 @@
+++# WebTech
++\ No newline at end of file
+diff --git a/emmet-laboratory/01-basic.html b/emmet-laboratory/01-basic.html
+new file mode 100644
+index 0000000..587716c
+--- /dev/null
++++ b/emmet-laboratory/01-basic.html
+@@ -0,0 +1,20 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    
++    <h1>One</h1>
++    <h2>Two</h2>
++    <p>Three</p>
++    <div>One</div>
++    <header>One</header>
++    <nav>One</nav>
++    <main>One</main>
++    <footer>One</footer>
++
++</body>
++</html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/02-class-ids.html b/emmet-laboratory/02-class-ids.html
+new file mode 100644
+index 0000000..cb6f45a
+--- /dev/null
++++ b/emmet-laboratory/02-class-ids.html
+@@ -0,0 +1,88 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    
++    <p class="introduction"></p>
++
++    <div id="container"></div>
++
++    <div class="card featured"></div>
++
++    <section id="about" class="content-sect"></section>
++
++    <header class="site-header"></header>
++
++    <nav id="main-nav"></nav>
++
++    <main class="content"></main>
++
++    <section id="about"></section>
++
++    <footer class="site-footer"></footer>
++
++    
++    <!-- Part 4 -->
++    <ul>
++        <li></li>
++    </ul>
++
++    <nav>
++        <ul>
++            <li></li>
++        </ul>
++    </nav>
++
++    <nav>
++        <ul>
++            <li></li>
++            <li></li>
++            <li></li>
++            <li></li>
++            <li></li>
++        </ul>
++    </nav>
++
++    <!--B-->
++    <h1></h1>
++    <p></p>
++
++    <h1></h1>
++    <h2></h2>
++    <p></p>
++    <p></p>
++
++    <!--C-->
++    <li></li>
++    <li></li>
++    <li></li>
++    <li></li>
++    <li></li>
++
++    <div></div>
++    <div></div>
++    <div></div>
++
++    <p></p>
++    <p></p>
++    <p></p>
++    <p></p>
++    <p></p>
++
++    <!--Part 5-->
++    <h1>Web Technologies</h1>
++
++    <p>Welcome to my webpage</p>
++
++    <h1>My Web Developement Journey</h1>
++
++    <p>I am learning HTML, CSS JavaScript, and web developement.</p>
++
++    
++
++</body>
++</html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/03-navigation.html b/emmet-laboratory/03-navigation.html
+new file mode 100644
+index 0000000..4312900
+--- /dev/null
++++ b/emmet-laboratory/03-navigation.html
+@@ -0,0 +1,82 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++
++    <ul>
++        <li class="item1"></li>
++        <li class="item2"></li>
++        <li class="item3"></li>
++        <li class="item4"></li>
++        <li class="item5"></li>
++    </ul>
++
++    <ul>
++        <li>Menu 1</li>
++        <li>Menu 2</li>
++        <li>Menu 3</li>
++        <li>Menu 4</li>
++        <li>Menu 5</li>
++    </ul>
++
++    <!--Challenge-->
++    <nav>
++        <ul>
++            <li>Home</li>
++            <li>About</li>
++            <li>Services</li>
++            <li>Projects</li>
++            <li>Contacts</li>
++        </ul>
++    </nav>
++
++    <!--Part 7-->
++    <nav>
++        <ul>
++            <li><a href=""></a></li>
++            <li><a href=""></a></li>
++            <li><a href=""></a></li>
++            <li><a href=""></a></li>
++            <li><a href=""></a></li>
++        </ul>
++    </nav>
++
++    <nav>
++        <ul>
++            <li><a href="">Menu 1</a></li>
++            <li><a href="">Menu 2</a></li>
++            <li><a href="">Menu 3</a></li>
++            <li><a href="">Menu 4</a></li>
++            <li><a href="">Menu 5</a></li>
++        </ul>
++    </nav>
++
++    <!--Challenge-->
++    <nav>
++        <ul>
++            <li>Home</li>
++            <li>About</li>
++            <li>Portfolio</li>
++            <li>Services</li>
++            <li>Contact</li>
++        </ul>
++    </nav>
++
++    <!--Part 8-->
++    <input type="text">
++
++    <input type="text" placeholder="Enter your name">
++
++    <img src="images/profile.jpg" alt="Profile Photo">
++
++    <a href="https:www.google.com">Google</a>
++
++
++    
++
++</body>
++</html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/04-form.html b/emmet-laboratory/04-form.html
+new file mode 100644
+index 0000000..199c0b8
+--- /dev/null
++++ b/emmet-laboratory/04-form.html
+@@ -0,0 +1,43 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++
++    <input type="text" class="text" placeholder="">
++    
++    <input type="email" name="email" id="email" placeholder="Email">
++
++    <input type="password" name="" id="">
++
++    <input type="checkbox" name="" id="">
++
++    <input type="radio" name="" id="">
++
++    <input type="submit" value="">
++
++    <!--Challenge-->
++    <p>CHALLENG</p><br><br>
++    <p><b>Student Registration Form</b><br></p>
++
++    <input type="text" name="student_id" id="student_id" placeholder="Student ID"><br>
++    <input type="text" name="full_name" id="full_name" placeholder="Full Name"><br>
++    <input type="email" name="email" id="email" placeholder="Email"><br>
++    <input type="password" name="password" id="password" placeholder="Password">
++    <p>Select Gender:</p>
++    <input type="radio" name="gender" id="male">
++    <label for="male">Male</label>
++    <input type="radio" name="gender" id="female">
++    <label for="female">Female</label><br>
++    <input type="text" name="course" id="course" placeholder="Course"><br>
++    <input type="text" name="hobbies" id="hobbies" placeholder="hobbies"><br>
++    <input type="text" name="address" id="address" placeholder="address">
++    <input type="submit" value="submit">
++    
++
++
++</body>
++</html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/05-semantic.html b/emmet-laboratory/05-semantic.html
+new file mode 100644
+index 0000000..860d020
+--- /dev/null
++++ b/emmet-laboratory/05-semantic.html
+@@ -0,0 +1,56 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    <!--Use Emmet to generate this structure-->
++    <header></header>
++    <nav></nav>
++    <main></main>
++    <section></section>
++    <article></article>
++    <aside></aside>
++    <footer></footer>
++
++    <!--challenge-->
++    <header>
++        <h1>header</h1>
++    </header>
++    <nav>
++        <ul>
++            <li><a href="">one</a></li>
++            <li><a href="">two</a></li>
++            <li><a href="">three</a></li>
++            <li><a href="">four</a></li>
++        </ul>
++    </nav>
++    <main>
++        <section>
++            <article></article>
++        </section>
++    </main>
++    <footer>
++        <p></p>
++    </footer>
++
++    <!--Part 11-->
++    <div class="container">
++        <header>
++            <h1>My Portfolio</h1>
++            <p>Web Developer</p>
++            <nav>
++                <ul>
++                    <li><a href="">Menu 1</a></li>
++                    <li><a href="">Menu 2</a></li>
++                    <li><a href="">Menu 3</a></li>
++                    <li><a href="">Menu 4</a></li>
++                </ul>
++            </nav>
++        </header>
++    </div>
++
++</body>
++</html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/index.html b/emmet-laboratory/index.html
+new file mode 100644
+index 0000000..d01f779
+--- /dev/null
++++ b/emmet-laboratory/index.html
+@@ -0,0 +1,11 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    
++</body>
++</html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/portfolio.html b/emmet-laboratory/portfolio.html
+new file mode 100644
+index 0000000..4877778
+--- /dev/null
++++ b/emmet-laboratory/portfolio.html
+@@ -0,0 +1,92 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    
++    <!--Header and navbar-->
++    <Header>
++        <h>Jehmar B. Cong-o</h>
++        <p>CITCS student on UC</p>
++        <nav>
++            <ul>
++                <li>Home</li>
++                <li>About</li>
++                <li>Skills</li>
++                <li>Projects</li>
++                <li>Contact</li>
++            </ul>
++        </nav>
++    </Header>
++
++    <!--About Section-->
++    <section id="about">
++        <h2>About Me</h2>
++        <div class="about-content">
++            <img src="https://placeholder.com" alt="Profile Page Picture" class="profile-img">
++            <div class="bio">
++                <p>I was born in Baguio, studied at Baguio, and now I am a college student at UC.</p>
++            </div>
++        </div>
++    </section>
++
++    <!--Skills secrion-->
++    <section id="skills">
++        <h2>Skills</h2>
++        <ul class="skills-list">
++            <li>HTML</li>
++            <li>CSS</li>
++            <li>Java</li>
++            <li>Phyton</li>
++            <li>SQL</li>
++            <li>Git</li>
++        </ul>
++    </section>
++
++    <section id="projects">
++        <h2>Projects</h2>
++        <div class="project-grid">
++            <div class="project-card">
++                <h3>Project 1</h3>
++                <p></p>
++                <a href="">Link</a>
++            </div>
++            <div class="project-card">
++                <h3>Project 2</h3>
++                <p></p>
++                <a href="">Link</a>
++            </div>
++            <div class="project-card">
++                <h3>Project 3</h3>
++                <p></p>
++                <a href="">Link</a>
++            </div>
++        </div>
++    </section>
++
++    <!--Contact section-->
++    <section id="contact">
++        <h2>Contact Me</h2>
++        <form action="" class="contact-form">
++            <div class="form-group"><label for=""></label><input type="text"></div>
++            <div class="form-group"><label for=""></label><input type="text"></div>
++            <div class="form-group"><label for=""></label><input type="text"></div>
++            <div class="form-group"><label for=""></label><textarea name="" id=""></textarea><button type="submit">Submit</button></div>
++        </form>
++    </section>
++
++    <footer>
++        <p>&copy; 2026 Jehmar B. Cong-o</p>
++    </footer>
++
++
++
++
++
++
++
++</body>
++</html>
+\ No newline at end of file
+
+commit dca083cf542f3d84b3f3441f17eb45cc5a13451f
+Author:     jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
+AuthorDate: 2026-09-24 01:51:26 +0000
+Commit:     jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
+CommitDate: 2026-09-24 01:51:26 +0000
+
+    did stuff
+
+diff --git a/HTML-LAB/about.html b/HTML-LAB/about.html
+index e69de29..c6ceee3 100644
+--- a/HTML-LAB/about.html
++++ b/HTML-LAB/about.html
+@@ -0,0 +1,38 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <title>
++        Jehmar's Website
++    </title>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++
++<body>
++
++    <h1>
++        --------------------------<br>
++        <b>MY PERSONAL PAGE</b><br>
++        --------------------------
++    </h1>
++    <h2>
++        Jehmar B. Cong-o
++    </h2>
++    <p>
++        Bachelor of Science in Information Technology 
++    </p>
++    <p>
++        About me<br>
++        -----------<br>
++        I am a student of the University of the Cordillieras, Technology has always been my interest and I think that taking a career that involves it will benifit me so much in the long run
++    </p>
++    <p>
++        My Hobbies<br>
++        -----------<br>
++        I enjoy playing online games, reading manwhua, and from time to time I like to study programming.
++        Right now I am currently making a 2d game from java, although My progress is really slow.
++    </p>
++
++</body>
++</html>
+\ No newline at end of file
+diff --git a/HTML-LAB/formatting.html b/HTML-LAB/formatting.html
+index 59d753d..b995f21 100644
+--- a/HTML-LAB/formatting.html
++++ b/HTML-LAB/formatting.html
+@@ -6,6 +6,43 @@
+     <title>Document</title>
+ </head>
+ <body>
++
++    <P>
++        this is no tag
++    </P>
++    <p>
++        <b>This is bold tag</b>
++    </p>
++    <p>
++        <strong>This is strong tag</strong>
++    </p>
++    <p>
++        <i>This is  i tag</i>
++    </p>
++    <p>
++        <em>this is em tag</em>
++    </p>
++    <p>
++        <u>this us u tag</u>
++    </p>
++    <p>
++        <mark> this is mark tag</mark>
++    </p>
++    <p>
++        <small>this is small tag</small>
++    </p>
++    <p>
++        <del> this is del tag</del>
++    </p>
++    <p>
++        <ins>this is ings tag</ins>
++    </p>
++    <p>
++        <sub> this is sub tag</sub>
++    </p>
++    <p>
++        <sup>this is sup tag</sup>
++    </p>
+     
+ </body>
+ </html>
+\ No newline at end of file
+
+commit e06ad235d9216c4257c904b6712d03302536d77e
+Author:     jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
+AuthorDate: 2026-09-24 08:54:54 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-09-24 08:54:54 +0800
+
+    Add files via upload
+
+diff --git a/HTML-LAB/LabAct2 - Coteng, Cedrick.py b/HTML-LAB/LabAct2 - Coteng, Cedrick.py
+new file mode 100644
+index 0000000..0e7054b
+--- /dev/null
++++ b/HTML-LAB/LabAct2 - Coteng, Cedrick.py	
+@@ -0,0 +1,56 @@
++lbs = 50
++kg = lbs * 0.453592
++
++print("Pounds:", lbs)
++print("Kilograms:", kg)
++
++# Miles to Kilometers
++mi = 10
++km = mi * 1.60934
++
++print("Miles:", mi)
++print("Kilometers:", km)
++
++# Fahrenheit to Celsius
++fahrenheit = 86
++celsius = (fahrenheit - 32) * 5 / 9
++
++print("Fahrenheit:", fahrenheit)
++print("Celsius:", celsius)
++
++# Average age of 10 students
++age1 = 15
++age2 = 16
++age3 = 15
++age4 = 17
++age5 = 16
++age6 = 15
++age7 = 16
++age8 = 17
++age9 = 15
++age10 = 16
++
++average = (age1 + age2 + age3 + age4 + age5 + age6 + age7 + age8 + age9 + age10) / 10
++
++print("\nAges of the students:")
++print(age1, age2, age3, age4, age5)
++print(age6, age7, age8, age9, age10)
++print("Average age:", average)
++
++# Fantasy story
++hero = "Luna"
++sword = "Moon Sword"
++dragon = "Ember"
++potion = "Healing Potion"
++spell = "Fireball"
++
++story = """
++Once upon a time, """ + hero + """ went into a dark forest.
++She carried the """ + sword + """ and met a dragon named """ + dragon + """.
++The dragon was angry, so Luna drank a """ + potion + """.
++Then she used the """ + spell + """ and defeated the dragon.
++Luna became a hero and lived happily ever after.
++"""
++
++print("\nFantasy Story:")
++print(story)
+\ No newline at end of file
+diff --git a/HTML-LAB/Untitled-1.py b/HTML-LAB/Untitled-1.py
+new file mode 100644
+index 0000000..f128db7
+--- /dev/null
++++ b/HTML-LAB/Untitled-1.py
+@@ -0,0 +1,5 @@
++print(" age = 12")
++student_age = 12
++print(f"Student Age is {student_age}")
++age = 12
++print(age)
+\ No newline at end of file
+diff --git a/HTML-LAB/about.html b/HTML-LAB/about.html
+new file mode 100644
+index 0000000..e69de29
+diff --git a/HTML-LAB/contact.html b/HTML-LAB/contact.html
+new file mode 100644
+index 0000000..e69de29
+diff --git a/HTML-LAB/formatting.html b/HTML-LAB/formatting.html
+new file mode 100644
+index 0000000..59d753d
+--- /dev/null
++++ b/HTML-LAB/formatting.html
+@@ -0,0 +1,11 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    
++</body>
++</html>
+\ No newline at end of file
+diff --git a/HTML-LAB/index.html b/HTML-LAB/index.html
+new file mode 100644
+index 0000000..eee320d
+--- /dev/null
++++ b/HTML-LAB/index.html
+@@ -0,0 +1,36 @@
++<html>
++<head>
++    <title>
++        TITLE NG HTML NA TO
++    </title>
++</head>
++
++<body>  
++
++    <p>
++        ================================<br>
++        <b>MY PERSONAL PAGE</b><br>
++        ================================<br>
++    </p>
++    
++    <h1>
++        Jehmar B. Cong-o
++    </h1>
++    <h2>
++        Bachelor of Science in Information Technology
++    </h2>
++    <p>
++        <b>About Me</b> <br>
++        ------------<br>
++        I am a student of the University of the Cordilleras CITCS webTechnology track. I am knowlegle in java Java and Python.
++        get more info from me portfolio <a href="https://jehmarcongostudent-alt.github.io/CC1-Online-Portfolio/">here</a>
++        <br>
++        <br>
++        <b>My hobbies</b><br>
++        ---------------<br>
++        I like to watch anime, and read manwhua. From time to time I also try to develope a game ive been making for fun.
++    </p>
++
++</body>
++</html>
++
+
+commit 3badb0b8a5c3de7f51080d42de59a476a933833c
+Author:     jehmarcongostudent-alt <jehmarcongo.student@gmail.com>
+AuthorDate: 2026-09-19 09:48:54 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-09-19 09:48:54 +0800
+
+    Initial commit
+
+diff --git a/README.md b/README.md
+new file mode 100644
+index 0000000..b407ac5
+--- /dev/null
++++ b/README.md
+@@ -0,0 +1 @@
++# WebTech
+\ No newline at end of file
